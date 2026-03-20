@@ -1,0 +1,47 @@
+{
+  "items": [
+    {
+      "id": "1",
+      "name": "Новостной портал 'Вести'",
+      "securityLevel": "medium",
+      "mediaType": "news"
+    },
+    {
+      "id": "2",
+      "name": "Социальная сеть 'Пример'",
+      "securityLevel": "high",
+      "mediaType": "social"
+    },
+    {
+      "id": "3",
+      "name": "Телеканал 'Новости 24'",
+      "securityLevel": "low",
+      "mediaType": "tv"
+    },
+    {
+      "name": "adw",
+      "securityLevel": "low",
+      "mediaType": "tv",
+      "id": "9733"
+    },
+    {
+      "id": "4395",
+      "name": "52",
+      "securityLevel": "low",
+      "mediaType": "news"
+    },
+    {
+      "id": "a4e7"
+    },
+    {
+      "id": "bd85"
+    },
+    {
+      "id": "881c",
+      "name": "Новый медиаресурс",
+      "securityLevel": "high",
+      "mediaType": "social"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
